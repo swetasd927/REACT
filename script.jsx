@@ -11,7 +11,13 @@
 // import greet from './app.js'
 // greet();
 
-//using test.js for importing
-import name, { age, skills } from "./app.js"
-import user from "./test.js"
-console.log(user, name, age, skills, );
+// //using test.js for importing
+// import name, { age, skills } from "./app.js"
+// import user from "./test.js"
+// console.log(user, name, age, skills, );
+
+function Hero(){
+console.log('Hello sweta!');
+
+}
+<Hero/>
